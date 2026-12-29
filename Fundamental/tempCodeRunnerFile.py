@@ -1,1 +1,2 @@
-rev_num +last_digit
+if i != num // i:
+            #     divisors.append(num // i)

@@ -88,6 +88,49 @@ target = 0
 print(fourSum(arr,target))
 
 
-      
+# brute-force-solution
+print("this is brute force solution")
+def four_sum(nums):
+    n = len(nums)
+    result = set()
+
+    for i in range(n):
+        for j in range(i+1, n):
+            for k in range(j+1, n):
+                for l in range(k+1,n):
+                    if nums[i]+ nums[j]+nums[k]+nums[l] == target:
+                        temp = [nums[i], nums[j], nums[k], nums[l]]
+                        temp.sort()
+                        result.add(tuple(temp))
+
+    return [list(ans) for ans in result]
+nums = [1,0,-1,0,-2,2]
+target = 0
+
+print(four_sum(nums))
+
+# better-soliution
+print("better-solution")
+
+def four_sum(nums,target):
+    n = len(nums)
+    result = set()
+
+    for i in range(n):
+        for j in range(i+1,n):
+            my_set = set()
+            for k in range(j+1,n):
+                fourth = target -(nums[i]+nums[j]+nums[k])
+                if fourth in my_set:
+                    temp = [nums[i], nums[j],nums[k],fourth]
+                    temp.sort()
+                    result.add(tuple(temp))
+                my_set.add(nums[k])
+
+    return [list(ans) for ans in result]
+nums = [1,0,-1,0,-2,2]
+target = 0
+print(four_sum(nums,target))
+
 
     

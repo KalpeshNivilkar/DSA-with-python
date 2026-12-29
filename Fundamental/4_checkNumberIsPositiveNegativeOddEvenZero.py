@@ -16,7 +16,7 @@
 (checkNumber(28))"""""
 
 
-def checkNumber(num):
+'''def checkNumber(num):
     if num == 0:
         print("this is zero")
     if num < 0:
@@ -30,4 +30,18 @@ def checkNumber(num):
             print("this is odd number")
 
 num = int(input("enter the number : "))
-checkNumber(num)
+checkNumber(num)'''
+
+def is_pos_neg_zero(num):
+    if num == 0:
+        print(f"it is {num}")
+    elif num < 0:
+        print("it is negative")
+    else:
+        print("it is positive")
+        if num % 2 == 0:
+            print("it is even")
+        else:
+            print("it is odd")
+num = int(input("enter any number:"))
+is_pos_neg_zero(num)

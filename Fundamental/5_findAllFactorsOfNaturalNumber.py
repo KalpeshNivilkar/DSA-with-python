@@ -58,3 +58,13 @@ num = 28
 print(find_factors(num))
 
 
+def factorials(num):
+    ls = []
+    for i in range(1, int(num ** 0.5) + 1):
+        if num % i == 0:
+            ls.append(i)
+            if i != num // i:
+                ls.append(num//i)
+    return sorted(ls)
+num = 100
+print(factorials(num))

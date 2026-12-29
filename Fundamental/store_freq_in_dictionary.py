@@ -82,3 +82,46 @@ def store_freq(nums):
     return my_table
 nums = [10,21,21,21,11]
 print(store_freq(nums))
+
+
+def store_freq(ls):
+    
+    my_dict = dict()
+    for el in ls:
+        my_dict[el] = my_dict.get(el,0) + 1
+    return my_dict
+lists = [12,45,32,11,11]
+print(store_freq(lists))
+
+
+customers = [
+    {"name": "Amit", "city": "patna"},
+    {"name": "Rahul", "city": "Delhi"},
+    {"name": "Neha", "city": "patna"},
+    {"name": "Priya", "city": "Mumbai"},
+    {"name": "Raj", "city": "Delhi"}
+
+]
+def find_city_count_emp(customers):
+    count = {}
+    for customer in customers:
+        city = customer["city"]
+        if city in count:
+            count[city] += 1
+        else:
+            count[city] = 1
+    return count
+    
+print(find_city_count_emp(customers))
+
+def find_city_count_of_emp(customers):
+    count = {}
+    for cutsomer in customers:
+        city = customers["city"]
+        if city in count:
+            count[city] += 1
+        else:
+            count[city] = 1
+    return count
+
+
