@@ -1,4 +1,4 @@
-# check if number is primem or not 
+'''# check if number is primem or not 
 
 """""def is_prime(n):
     if n <= 1:
@@ -45,4 +45,22 @@ def prime(num):
         return True
     return False
 num = 36
-print(prime(num)) 
+print(prime(num)) '''
+
+
+
+def prime(num):
+    count = 0
+    for i in range(1,int(num ** 0.5)+ 1):
+        if num % i == 0:
+            count += 1
+
+            if i != num // i:
+                count += 1
+
+    if count == 2:
+        return True
+    return False
+
+num =97
+print(prime(num))

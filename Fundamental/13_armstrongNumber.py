@@ -110,3 +110,22 @@ def armstrong_num(num):
 num = 154
 print(armstrong_num(num))
 
+
+
+def armstrong_number(num):
+    og_num = num
+    n = len(str(num))
+
+    result = 0
+    power = n
+
+    while num > 0:
+        last_digit = num % 10
+        result += last_digit ** power
+        num = num // 10
+
+    if result == og_num:
+        return True
+    return False
+num = 153
+print(armstrong_number(num))
